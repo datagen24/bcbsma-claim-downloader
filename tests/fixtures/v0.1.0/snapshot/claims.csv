@@ -1,0 +1,3 @@
+scope,claim_number,last_observed_at,last_run_id,version_seq,member_suffix,claim_type,claim_status,display_claim_status,date_of_service,received_date,completed_date,amount_charged,amount_allowed,amount_covered,amount_owed,service_count,provider_npi,observation_count,version_count,first_observed_at
+default,100260701234500,2026-11-11T13:51:23.534289+00:00,88466966-b0a3-4483-83db-a082ea6ec3a0,1,01,MEDICAL,DENIED,Denied,2026-03-01,2026-03-05,2026-03-20,250,200.00,200.00,0,2,1000000004,1,1,2026-11-11T13:51:23.534289+00:00
+default,200260805432100,2026-11-11T13:51:23.535496+00:00,88466966-b0a3-4483-83db-a082ea6ec3a0,1,01,MEDICAL,COMPLETED,Completed,2026-03-01,2026-03-05,2026-03-20,250,200.00,200.00,0,2,1000000004,1,1,2026-11-11T13:51:23.535496+00:00

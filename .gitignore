@@ -1,0 +1,69 @@
+# --- Evidence and PHI: never commit -------------------------------------
+# Archives, databases and any captured response bodies.
+bcbsma-archive/
+archive/
+captures/
+reports/
+backups/
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Raw API responses. Only synthetic test fixtures and the sanitized schema
+# references are allowed into Git.
+*.json
+!reference/my-claims-sanitized.json
+!reference/claim-details-sanitized.json
+!tests/fixtures/**/*.json
+
+# Documents, screenshots and browser artefacts that could contain PHI.
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.heic
+*.har
+*.zip
+trace*.zip
+playwright-report/
+test-results/
+storage_state*
+*auth*.json
+*.cookies
+cookies.txt
+.env
+.env.*
+
+# --- Python / tooling ----------------------------------------------------
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.mypy_cache/
+.ruff_cache/
+
+# --- OS / editors --------------------------------------------------------
+.DS_Store
+.idea/
+.vscode/
+*.swp
+_tmp_build/
+_to_delete/
+
+# Synthetic fixture archive produced by the v0.1.0 code (fictional data; cross-version tests)
+!tests/fixtures/**/*.sqlite3
+!tests/fixtures/**/*.csv
+!tests/fixtures/*/archive/
+!tests/fixtures/*/archive/captures/
+!tests/fixtures/*/snapshot/captures/

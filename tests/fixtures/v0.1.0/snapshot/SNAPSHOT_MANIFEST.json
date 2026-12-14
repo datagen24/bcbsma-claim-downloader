@@ -1,0 +1,76 @@
+{
+  "files": [
+    {
+      "path": "SNAPSHOT_STATUS.txt",
+      "sha256": "c563c79f89c49afe0709f2f74fbc6f15907aa371f9ed28ed3dd0de2f10691c4b",
+      "size_bytes": 825
+    },
+    {
+      "path": "archive.sqlite3",
+      "sha256": "0e03c2508a12efbfe56c437bd651ec6cc9aa79997dc7eb82aff79b88e4faf268",
+      "size_bytes": 212992
+    },
+    {
+      "path": "captures/88466966-b0a3-4483-83db-a082ea6ec3a0/claims/100260701234500.json",
+      "sha256": "eb8bd9d95254acef71bc5571c0c03b270e405323814e03749f05c926770e6fcc",
+      "size_bytes": 3030
+    },
+    {
+      "path": "captures/88466966-b0a3-4483-83db-a082ea6ec3a0/claims/200260805432100.json",
+      "sha256": "2d0ebc7db511d446a9bf098adb8a11671c0472a3d9db4cd6eb00c451a8077a06",
+      "size_bytes": 3036
+    },
+    {
+      "path": "captures/88466966-b0a3-4483-83db-a082ea6ec3a0/index/my-claims.json",
+      "sha256": "ea3e8784434e5eb290c66d99254d3b5e7ecb627ba5010bf2b82adc8f63b4baca",
+      "size_bytes": 2103
+    },
+    {
+      "path": "captures/88466966-b0a3-4483-83db-a082ea6ec3a0/manifest.json",
+      "sha256": "1c67b57c76aa60ced6709fc857b0a90286235276da88415056bdede6a5819944",
+      "size_bytes": 3123
+    },
+    {
+      "path": "changes.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "claims.csv",
+      "sha256": "61f2b03ce3f3bb0017b09512fd15b44ecf9a29db8e011a947dfe405ea0d8ff13",
+      "size_bytes": 755
+    }
+  ],
+  "generated_at": "2026-11-11T13:51:23.546462+00:00",
+  "generator": "bcbsma-claims-archive/0.1.0",
+  "label": "COMPLETE-VERIFIED",
+  "notes": [
+    "captures/ files are byte-identical copies of the bodies archived by the collector (decoded entity bodies as delivered by Playwright, not wire bytes).",
+    "archive.sqlite3 is a consistent backup of the full archive database at snapshot time.",
+    "CSV files are derived summaries, not evidence.",
+    "This manifest is not signed. A synced copy is not independently timestamped or immutable; keep the manifest digest somewhere independent and compare hashes with other copies."
+  ],
+  "observation_window": {
+    "first_observed_at": "2026-11-11T13:51:23.534289+00:00",
+    "last_observed_at": "2026-11-11T13:51:23.535496+00:00",
+    "login_sessions": 1
+  },
+  "run": {
+    "completed_at": "2026-11-11T13:51:23.538020+00:00",
+    "error_summary": null,
+    "expected_claim_count": 2,
+    "failed_claim_count": 0,
+    "is_complete": 1,
+    "run_id": "88466966-b0a3-4483-83db-a082ea6ec3a0",
+    "scope": "default",
+    "started_at": "2026-11-11T13:51:23.532254+00:00",
+    "status": "complete",
+    "successful_claim_count": 2
+  },
+  "snapshot_format": 2,
+  "source_verification": {
+    "errors": 0,
+    "ok": true,
+    "warnings": 0
+  }
+}

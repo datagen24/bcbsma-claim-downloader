@@ -1,0 +1,71 @@
+{
+  "body_representation": "Bodies are the decoded HTTP entity bodies delivered by Playwright (content-encoding such as gzip already removed). They are not wire bytes or network packets.",
+  "canonical_version": "jcs-like-v1",
+  "failed_responses": [],
+  "files": [
+    {
+      "acquisition": "observed",
+      "canonical_sha256": "958ccc042175f005de23af98b5183e1398f640763c30720c47268bf32ba0c56e",
+      "claim_number": null,
+      "endpoint": "my-claims",
+      "http_status": 200,
+      "parse_error": false,
+      "path": "captures/88466966-b0a3-4483-83db-a082ea6ec3a0/index/my-claims.json",
+      "raw_sha256": "ea3e8784434e5eb290c66d99254d3b5e7ecb627ba5010bf2b82adc8f63b4baca",
+      "response_id": "9d64d478-7092-4ad5-9509-b409c3f0ad55",
+      "retrieved_at": "2026-11-11T13:51:23.532798+00:00",
+      "size_bytes": 2103
+    },
+    {
+      "acquisition": "requested",
+      "canonical_sha256": "499ab55328db5fbe0fe2c53fbbbcf0a4ebd403a0ec85338131d424330145cdc1",
+      "claim_number": "100260701234500",
+      "endpoint": "claim-details",
+      "http_status": 200,
+      "parse_error": false,
+      "path": "captures/88466966-b0a3-4483-83db-a082ea6ec3a0/claims/100260701234500.json",
+      "raw_sha256": "eb8bd9d95254acef71bc5571c0c03b270e405323814e03749f05c926770e6fcc",
+      "response_id": "252c7c60-aabd-43dc-ad68-5ec5a7fa3713",
+      "retrieved_at": "2026-11-11T13:51:23.534289+00:00",
+      "size_bytes": 3030
+    },
+    {
+      "acquisition": "requested",
+      "canonical_sha256": "b6f2677659d770383f8da65604d7dac53bfca6382b501f41353cc35aafabaead",
+      "claim_number": "200260805432100",
+      "endpoint": "claim-details",
+      "http_status": 200,
+      "parse_error": false,
+      "path": "captures/88466966-b0a3-4483-83db-a082ea6ec3a0/claims/200260805432100.json",
+      "raw_sha256": "2d0ebc7db511d446a9bf098adb8a11671c0472a3d9db4cd6eb00c451a8077a06",
+      "response_id": "5fd96660-6525-442d-896c-cb872b253f3c",
+      "retrieved_at": "2026-11-11T13:51:23.535496+00:00",
+      "size_bytes": 3036
+    }
+  ],
+  "generated_at": "2026-11-11T13:51:23.536618+00:00",
+  "generator": "bcbsma-claims-archive/0.1.0",
+  "manifest_format": 2,
+  "observation_window": {
+    "acquisition_segments": 1,
+    "first_observed_at": "2026-11-11T13:51:23.534289+00:00",
+    "last_observed_at": "2026-11-11T13:51:23.535496+00:00",
+    "note": "Claims were observed at their own retrieval times within this window. A run with more than one segment was resumed after a new login and is not a simultaneous snapshot."
+  },
+  "primary_index_response_id": "9d64d478-7092-4ad5-9509-b409c3f0ad55",
+  "run_id": "88466966-b0a3-4483-83db-a082ea6ec3a0",
+  "scope": "default",
+  "segments": [
+    {
+      "ended_at": "2026-11-11T13:51:23.536427+00:00",
+      "first_observed_at": "2026-11-11T13:51:23.534289+00:00",
+      "kind": "initial",
+      "last_observed_at": "2026-11-11T13:51:23.535496+00:00",
+      "observations": 2,
+      "segment_no": 1,
+      "session_established_at": "2026-11-11T13:51:23.532687+00:00",
+      "started_at": "2026-11-11T13:51:23.532590+00:00"
+    }
+  ],
+  "started_at": "2026-11-11T13:51:23.532254+00:00"
+}

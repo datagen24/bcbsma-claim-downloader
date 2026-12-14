@@ -1,0 +1,19 @@
+SNAPSHOT STATUS: COMPLETE-VERIFIED
+
+COMPLETE-VERIFIED means every claim in the captured index was retrieved and validated, and the source
+archive passed integrity verification when this snapshot was made. PARTIAL-* means the capture did not
+finish (see status and note below); the evidence it holds is genuine but not a full set. UNVERIFIED-* means
+the source archive reported integrity errors for this run.
+
+Run:                88466966-b0a3-4483-83db-a082ea6ec3a0
+Scope:              default
+Run status:         complete
+Claims expected:    2
+Claims captured:    2
+Claims failed:      0
+Source verify:      passed
+Note:               -
+Observed (UTC):     2026-11-11T13:51:23.534289+00:00  ..  2026-11-11T13:51:23.535496+00:00
+Login sessions:     1
+
+Check this folder on its own with:  bcbsma verify-snapshot <this folder>
